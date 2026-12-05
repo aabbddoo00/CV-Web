@@ -789,3 +789,65 @@ h2 {
         margin-top: 0;
     }
 }
+
+/* ==========================================================
+   COVER LETTER
+   ========================================================== */
+.letter__body {
+    max-width: 66ch;
+    margin: 32px auto 0;
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: var(--ink);
+}
+
+.letter__body p + p {
+    margin-top: 14px;
+}
+
+.letter__body .letter__subject {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.letter__body a {
+    border-bottom: 1px solid var(--line);
+}
+
+.letter__body a:hover {
+    color: var(--accent);
+}
+
+.letter__sign {
+    margin-top: 22px;
+}
+
+.letter__sign b {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+@media print {
+    .letter__body {
+        max-width: none;
+        margin-top: 18px;
+        font-size: 11.8px;
+        line-height: 1.65;
+    }
+
+    .letter__body p + p {
+        margin-top: 9px;
+    }
+
+    .letter__body .letter__subject {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .letter__sign b {
+        font-size: 15px;
+    }
+}
